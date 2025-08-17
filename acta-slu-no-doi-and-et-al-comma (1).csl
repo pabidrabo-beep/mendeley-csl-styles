@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0">
+  <info>
+    <title>Acta SLU No DOI and et al.,</title>
+    <id>http://www.zotero.org/styles/acta-slu-no-doi-and-et-al-comma</id>
+    <link href="http://www.zotero.org/styles/acta-slu-no-doi-and-et-al-comma" rel="self"/>
+    <author>Custom CSL Generator</author>
+    <category citation-format="author-date"/>
+    <updated>2024-04-27T00:00:00+00:00</updated>
+  </info>
+  <macro name="author">
+    <names variable="author" delimiter=", " and="text" delimiter-precedes-last="contextual">
+      <name/>
+      <et-al suffix=","/>
+    </names>
+  </macro>
+  <macro name="access"/>
+  <citation>
+    <layout delimiter=", ">
+      <text macro="author"/>
+    </layout>
+  </citation>
+  <bibliography>
+    <layout delimiter=". ">
+      <text macro="author"/>
+      <text macro="access"/>
+    </layout>
+  </bibliography>
+</style>
